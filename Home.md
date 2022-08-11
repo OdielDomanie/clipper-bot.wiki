@@ -9,7 +9,7 @@ Supports optional slash commands.
 
 ## How to use
 
-If you are *not* using slash commands, you can use `__help` to get details of individual commands.
+If you are not using slash commands, you can use `__help` to get details of individual commands.
 
 From simple to advanced:
 
