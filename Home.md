@@ -9,7 +9,7 @@ Supports optional slash commands.
 
 ## How to use
 
-If you are not using slash commands, you can use `__help` to get details of individual commands.
+(If you are not using slash commands, you can use `__help` to get details of individual commands.)
 
 From simple to advanced:
 
@@ -34,7 +34,7 @@ Clip the timestamp. If you don't include the stream URL, the last stream in the 
 ![image](https://user-images.githubusercontent.com/76059582/184143916-80909a73-ef47-4ba5-a42a-e77d2928c097.png)
 
 `/edit 1001232251218981234`
-Add edit controls to a clip. The number is either the message id, or the link to the message. You can find either of them on the `...` menu at the upper left of a message on Discord.
+Add edit controls to a clip. The number is either the message id, or the link to the message. You can find either of them in the `...` menu at the upper right of a message on Discord.
 
 `/ss`  Take a screenshot with anime-face detection.
 
