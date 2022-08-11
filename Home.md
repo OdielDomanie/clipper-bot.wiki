@@ -48,7 +48,7 @@ Use `/register <channel_name>` to "register" a streamer channel to a text channe
 
 The Discord file size limit is 8 MB for unboosted, and 100 MB for boosted servers. If the clips exceed this size, the bot posts a *link* to a clip instead. This is disabled by default, so be sure to run `/allow-links True` once allow the bot to post links.
 
-If something "yabe" happens on stream, or if a stream is "unarchived", and you don't want people to clip that stream, use `/block-stream <stream_url>` to block that particular stream from being clipped for the next 48 hours (enough time for the VOD to either be edited or privated.)
+If something "yabe" happens on stream, or if a stream is "unarchived", and you don't want people to clip that stream, use `/block-stream <stream_url>` to block that particular stream from being clipped for the next 48 hours (probably enough time for the VOD to either be edited or privated.)
 
 ### Slash commands
 
@@ -64,3 +64,5 @@ Use `__help Admin` to explore the settings related commands.
 The permission system for legacy commands is too complicated (and buggy) that I can't explain how to use them here, it is better to just contact me (developer) and ask, or even better yet, use slash commands instead as those have a permission system built in.
 
 ### Adding to the server
+
+Contact me (Terlick#8575) at Discord if you want to add the bot to your server, or have any questions.
