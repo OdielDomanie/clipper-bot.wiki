@@ -67,4 +67,4 @@ The permission system for legacy commands is too complicated (and buggy) that I 
 
 ### Adding to the server
 
-Contact me (Terlick#8575) at Discord if you want to add the bot to your server, or have any questions.
+You can contact me (Terlick#8575) at Discord if you want to add the bot to your server, or have any questions.
