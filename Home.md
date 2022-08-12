@@ -45,7 +45,7 @@ Add edit controls to a clip. The number is either the message id, or the link to
 
 ![image](https://user-images.githubusercontent.com/76059582/184271732-4afc9ab5-5159-43b2-9265-2f77b8c94735.png)
 
-Use `/register <channel_name>` to "register" a streamer channel to a text channel. "channel_name" can be the name of a Vtuber, or a channel url (for example, `register Selen` will register all youtube and twitch channels). The streams of the registered streamer channel can now be clipped in this particular text channel.
+Use `/register <channel_name>` to "register" a streamer channel to a text channel. "channel_name" can be the name of a Vtuber, or a channel url (for example, `register Selen` will register both Youtube and Twitch channels). The streams of the registered streamer channel can now be clipped in this particular text channel.
 
 `/unregister` to undo the above. Note: If you are ever deleting a text channel or removing the bot from the server, please unregister all the channels first to make my life easier :)
 
