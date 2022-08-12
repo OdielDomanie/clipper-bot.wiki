@@ -46,6 +46,8 @@ Use `/register <channel_name>` to "register" a streamer channel to a text channe
 
 `/unregister` to undo the above. Note: If you are ever deleting a text channel or removing the bot from the server, please unregister all the channels first to make my life easier :)
 
+![image](https://user-images.githubusercontent.com/76059582/184272444-63916180-a468-44b2-917b-a3804f5ef69e.png)
+
 `/stream <channel url or stream url>` to enable clipping one particular stream. If you enter a channel, that channel's current or next stream will be enabled.
 
 The Discord file size limit is 8 MB for unboosted, and 100 MB for boosted servers. If the clips exceed this size, the bot posts a *link* to a clip instead. This is disabled by default, so be sure to run `/allow-links True` once allow the bot to post links.
