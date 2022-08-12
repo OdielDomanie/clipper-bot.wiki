@@ -40,7 +40,9 @@ Add edit controls to a clip. The number is either the message id, or the link to
 
 ## Setup (for mods)
 
-Use `/register <channel_name>` to "register" a streamer channel to a text channel. "channel_name" can be the name of a Vtuber, or a channel url. The streams of the registered streamer channel can now be clipped in this particular text channel.
+![image](https://user-images.githubusercontent.com/76059582/184271732-4afc9ab5-5159-43b2-9265-2f77b8c94735.png)
+
+Use `/register <channel_name>` to "register" a streamer channel to a text channel. "channel_name" can be the name of a Vtuber, or a channel url (for example, `register Selen` will register all youtube and twitch channels). The streams of the registered streamer channel can now be clipped in this particular text channel.
 
 `/unregister` to undo the above. Note: If you are ever deleting a text channel or removing the bot from the server, please unregister all the channels first to make my life easier :)
 
@@ -58,7 +60,7 @@ By default, all commands are disabled except to the server admins, even if it do
 
 If the bot is already on the server, but it doesn't have slash commands, you need to re-invite the bot with the new invite link.
 
-The permission system for legacy (non-slash) commands does **not** sync with the slash commands, so it is advised to only use slash commands or the other. You can disable legacy commands by simply removing the "View Channel (Read Messages)" permission from the bot.
+The permission system for legacy (non-slash) commands does **not** sync with the slash commands, so it is advised to **only enable slash commands or the legacy commands, and not the both type of commands at the same time**. You can disable legacy commands by simply removing the "View Channel (Read Messages)" permission from the bot.
 
 ### Legacy commands
 
