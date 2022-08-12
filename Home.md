@@ -26,10 +26,13 @@ Clip from 2 minutes ago with a duration of 40 seconds.
 
 `/a` is the same as `/c`, but audio only.
 
-![image](https://user-images.githubusercontent.com/76059582/184143768-ebd9d9a0-dcdf-449b-ae77-0f0a9d9e4837.png)
+![image](https://user-images.githubusercontent.com/76059582/184273390-f453b738-91d4-4e51-8d1c-d7bda64bc212.png)
+
+![image](https://user-images.githubusercontent.com/76059582/184273230-3f2cabbc-1d96-44ec-8b1e-cb89b7068aed.png)
+
 
 `/c-timestamp 30:00 1:00`  
-Clip the timestamp. If you don't include the stream URL, the last stream in the channel is assumed.
+Clip the timestamp. Stream URL is optional, and if you don't include it, the last stream in the channel is assumed.
 
 ![image](https://user-images.githubusercontent.com/76059582/184143916-80909a73-ef47-4ba5-a42a-e77d2928c097.png)
 
