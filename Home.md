@@ -61,7 +61,7 @@ If something "yabe" happens on stream, or if a stream is "unarchived", and you d
 
 ### Slash commands
 
-By default, all commands are disabled except to the server admins, even if it doesn't appear so in the Discord menu (this is a Discord bug). You need to manually assign roles to the commands. `/c`, `/c-timestamp`, `/edit`, `/a`, `/ss` commands are for general use, while the __other commands should have more restricted permissions__.
+By default, all commands are disabled except to the server admins, even if it doesn't appear so in the Discord menu (this is a Discord bug). You need to manually assign roles to the commands in the Discord GUI. `/c`, `/c-timestamp`, `/edit`, `/a`, `/ss` commands are for general use, while the __other commands should have more restricted permissions__.
 
 #### Migrating
 
